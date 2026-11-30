@@ -3,6 +3,7 @@
 A Looker Studio dashboard for WordWeave game progress.
 
 ## Data
+
 `make_sample.py` generates `wordweave_progress_SAMPLE.csv`: made-up data for
 25 players over five weeks. One row is one level attempt.
 
@@ -12,6 +13,7 @@ score, duration_seconds, hints_used.
 Run: `python3 make_sample.py`
 
 ## Dashboard
+
 Import the CSV into Google Sheets and connect it to Looker Studio.
 
 - Players, attempts and completion rate
@@ -20,4 +22,5 @@ Import the CSV into Google Sheets and connect it to Looker Studio.
   hardest levels
 
 ## Note
+
 The data is sample data. WordWeave does not send real events yet.
